@@ -1,5 +1,7 @@
 # TFTPD64
 
+Download latest version from Releases:       
+https://github.com/tftpdl/TFTPD64/releases/tag/v4.74
 
 ## Introduction
 
@@ -9,10 +11,9 @@ Typical uses include flashing routers, switches, IP phones, and thin clients; se
 
 This documentation covers the practical side of Tftpd64: initial setup, per-service configuration, transfer parameters, access control, and diagnostics. Administrators will learn how to bind services to a specific interface, restrict file system access to a safe root directory, and read the built-in log to identify timeouts and permission errors. The sections assume a working knowledge of TCP/IP and are aimed at users who need a dependable TFTP and DHCP solution on Windows without the overhead of enterprise servers.
 
+Tftpd64 bundles five core network infrastructure services into one tiny native Windows binary. Rather than rolling out heavyweight server roles or spinning up a full Linux VM just to flash a switch or PXE-boot an ISO, you get a working provisioning server on any Windows workstation within seconds.
 
-**Tftpd64** (alongside its 32-bit counterpart **Tftpd32**) packs five essential network infrastructure daemons into a single, ultra-lightweight native Windows executable. Instead of deploying bulky server roles or complex Linux virtual machines just to flash a switch or boot an ISO over the network, Tftpd64 turns any Windows workstation into a ready-to-use provisioning server in seconds.
-
-All settings are stored cleanly in a local **`tftpd64.ini`** file—leaving zero registry clutter and requiring zero installation.
+All settings are stored cleanly in a local `tftpd64.ini` file—leaving zero registry clutter and requiring zero installation.
 
 ---
 
